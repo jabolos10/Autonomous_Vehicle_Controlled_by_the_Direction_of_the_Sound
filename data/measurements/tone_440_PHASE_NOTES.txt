@@ -1,0 +1,1 @@
+Phase method: dRL=wrap(phR-phL), dFB=wrap(phF-phB); angle=atan2(dRL-offRL, dFB-offFB). Offsets fitted once: bare (0,26), pods (-14,28). Theory max diff 360*440*0.23/343=106 deg.

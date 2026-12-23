@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "filename": "SoundCar_v2_B_wired.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "727386ff-6b2d-4340-b393-1a777b43d1d4",
+      ""
+    ],
+    [
+      "4bb00246-997d-4412-921b-4d3890374751",
+      "Inside one microphone module"
+    ],
+    [
+      "a26bb10d-62bf-46e3-beba-3b5d296c44de",
+      "Inside the L298N (channel A)"
+    ]
+  ],
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "text_variables": {}
+}

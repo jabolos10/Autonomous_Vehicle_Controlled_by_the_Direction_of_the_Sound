@@ -1,0 +1,5 @@
+setup,distance_m,claps_total,claps_per_side,correct,accuracy_pct,front_back_gap_db
+bare_mics,2,40,10,13,32.5,1.8
+pods,2,40,10,32,80.0,4.9
+pods_plus_mic_gain,2,40,10,40,100.0,7.3
+pods_plus_mic_gain_plus_1khz_highpass,2,40,10,29,72.5,

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "filename": "SoundCar_v2_A_labels.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "91d72791-c6ba-4e62-a97a-c45845193187",
+      ""
+    ]
+  ],
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "text_variables": {}
+}

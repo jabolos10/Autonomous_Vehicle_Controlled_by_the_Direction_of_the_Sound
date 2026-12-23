@@ -1,0 +1,6 @@
+01.12.2026 – car test without driving (motors disconnected), AUTKO_SOUND_440, pods, speaker 0.5 m, tone 440 Hz, mode "Angle 440 Hz".
+True angles taken from the order of the test (user: one try per angle in the first pass; repeats at 0, 60, 90, 150, 180).
+status: used = final dataset; first_pass_superseded / superseded = earlier tries replaced by careful repeats (speaker centred / measured with a ruler);
+excluded = user said the speaker was misplaced; tracking = speaker being moved (shows the car follows small changes: 338 -> 341 -> 346 -> 354 -> 356 -> 356).
+Silent cycles (no tone) always gave 'none' (max amplitude < 3), no false decisions. Rows with amplitude ~2 (tone too weak / late) also gave 'none'.
+Turn command = angle / 90 * 255 pulses (e.g. 77 deg -> 218, 169 deg -> 478); with motors off every turn ends at the (angle-scaled) timeout.

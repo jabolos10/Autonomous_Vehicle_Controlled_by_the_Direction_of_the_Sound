@@ -1,0 +1,1 @@
+Rows 59: extra 3 kHz 90 deg. Rows 60-65: 1 kHz pods retry 30.11 (0 deg: L/R win; 30 deg: B wins) - 1 kHz not directional indoors.

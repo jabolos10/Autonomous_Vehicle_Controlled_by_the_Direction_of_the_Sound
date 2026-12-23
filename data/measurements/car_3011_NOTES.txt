@@ -1,0 +1,1 @@
+# car on the spot, motors unpowered, 0.5 m, pods, 30.11. Silence rows: tone 0.0-0.6 (TONE_MIN 3), clap 116-223 (threshold 450). Row 50 (F 1.6) = tone too weak/late, not counted.

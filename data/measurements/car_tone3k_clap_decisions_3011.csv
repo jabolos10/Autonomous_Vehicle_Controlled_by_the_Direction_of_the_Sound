@@ -1,0 +1,17 @@
+n,mode,L,R,F,B,direction,expected
+49,tone3k,1.8,1.3,11.1,2.0,up,up
+51,tone3k,2.6,2.2,18.8,1.5,up,up
+54,tone3k,1.9,15.3,4.1,3.7,right,right
+55,tone3k,2.3,21.6,4.7,3.0,right,right
+57,tone3k,3.7,4.2,3.1,20.6,down,down
+58,tone3k,2.2,2.4,2.9,17.0,down,down
+59,tone3k,8.3,3.5,1.0,0.9,left,left
+60,tone3k,16.2,4.4,2.6,2.1,left,left
+86,clap,893,701,1601,588,up,up
+87,clap,262,284,525,277,up,up
+88,clap,305,1393,483,777,right,right
+89,clap,367,563,323,435,right,right
+90,clap,730,844,846,2218,down,down
+91,clap,657,718,447,1023,down,down
+92,clap,1373,344,507,431,left,left
+93,clap,932,220,294,279,left,left

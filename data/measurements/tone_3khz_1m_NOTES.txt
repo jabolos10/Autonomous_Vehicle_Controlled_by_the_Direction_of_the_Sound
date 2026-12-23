@@ -1,0 +1,7 @@
+3 kHz, pods, 1 m, indoor, 29.11
+Rows 1-22: floor covered with blankets/towels only.
+Rows 23-58: plus pillows moved around per angle to damp wall reflections (setup differs per angle = best case, not a normal room).
+Last good row per angle = final value (shown in the POLAR_TEST table).
+Results: 90 deg fixed (R wins 9/9, rows 23-24, 52-58), 60 deg fixed (rows 32-33).
+210 deg was the most sensitive to reflections; many 210 rows were taken while moving pillows around (setup changing), so they are not a fair hit-rate. Final 210 row (51) correct.
+Noise floor (rms, pk) rose from row 23 on, B the most (rms 16 -> 23).

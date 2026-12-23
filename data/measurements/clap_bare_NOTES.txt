@@ -1,0 +1,1 @@
+Row 2 (0 deg) removed: misclick, strong echo. Result: 67/71 above threshold (94%), 12/12 angles.

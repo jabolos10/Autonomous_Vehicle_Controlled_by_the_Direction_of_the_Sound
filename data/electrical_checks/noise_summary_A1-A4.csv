@@ -1,0 +1,6 @@
+condition,series,n_rows,median_avg_L,median_avg_R,median_avg_F,median_avg_B,max_L,max_R,max_F,max_B,rowavg4_median,rowavg4_min,rowavg4_max,rowmax_median,rowmax_max
+"Silence, motor battery on",A1,33,137,142,150,82,242,249,281,156,127.8,101.8,143.0,238,281
+Car stopped between drives,A2 SIGNAL,20,122,118,131,85,230,217,268,142,113.2,104.2,126.0,202,268
+Motors running,A2 DRIVE,15,122,116,130,84,222,198,230,148,112.5,108.0,119.8,207,230
+"Silence, motor battery off",A3,38,110,91,119,82,198,156,206,149,100.8,87.0,109.8,190,206
+"Silence, ESP32 on laptop USB",A4,35,101,133,132,100,197,250,238,181,116.2,104.2,139.0,216,250

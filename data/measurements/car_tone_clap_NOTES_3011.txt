@@ -1,0 +1,1 @@
+Silence tone windows (41-48,52-53,56,61-83): all amps 0.0-0.6, threshold 3.0 -> 0 false triggers. Silence clap windows ~120-220 < 450 -> 0 false. Motors disconnected, so Moves show 0 pulses/timeouts (expected).
